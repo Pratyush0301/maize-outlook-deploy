@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: maize-outlook-europe
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
